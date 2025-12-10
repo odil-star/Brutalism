@@ -1,0 +1,109 @@
+.project {
+    padding: 140px 0;
+}
+
+.project__content span {
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 90%;
+    color: #f3f3f3;
+}
+
+.project__content h2 {
+    max-width: 282px;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 90%;
+    color: #f3f3f3;
+    margin-top: 20px;
+}
+
+.project__content-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-auto-rows: 296px;
+    margin-top: 80px;
+    gap: 20px;
+}
+
+.project__content-cards-item {
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f3f3f3;
+    display: grid;
+    grid-template-columns: 477px 325px;
+    justify-content: space-between;
+  
+    
+}
+
+.project__content-cards-item-options {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+.project__content-cards-item-options h3 {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 90%;
+    color: #f3f3f3;
+}
+
+.project__content-cards-item-options span {
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 140%;
+    color: #b5b5b5;
+    margin-top: 40px;
+}
+
+.project__content-cards-item-options p {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 90%;
+    color: #f3f3f3;
+    margin-top: 80px;
+}
+@media (max-width: 768px) {
+
+    .project__content-cards {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .project__content-cards-item {
+        display: flex;              /* ← заменяем grid */
+        flex-direction: column;     /* ← теперь элементы идут снизу */
+        gap: 20px;                  /* по желанию */
+        width: 100%;
+    }
+
+    .project__content-cards-item img {
+        width: 100%;
+        height: auto;
+    }
+
+    .project__content-cards-item-options {
+        align-items: flex-start;
+        
+    }
+
+    .project__content-cards-item-options + .primary-button {
+        display: flex;
+        justify-content: space-between;
+        gap: 50px;
+    }
+    .project__content-cards-item-options span,
+    .project__content-cards-item-options p {
+        margin-top: 20px; /* уменьшить огромные отступы */
+    }
+    
+    .project__content-cards-item {
+        width: 100%;
+        max-width: 100%;
+    }
+}
